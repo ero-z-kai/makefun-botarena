@@ -1,0 +1,9 @@
+{
+  "name": "botarena-replayable-duel-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "test": "node --test"
+  }
+}
